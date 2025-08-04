@@ -1,2 +1,2 @@
 // El principal objetivo de este desafío es fortalecer tus habilidades en lógica de programación. Aquí deberás desarrollar la lógica para resolver el problema.
-alert "primer cambio"
+console.log("¡Bienvenido al desafío de lógica de programación!");
